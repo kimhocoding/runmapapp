@@ -1,0 +1,31 @@
+html, body {
+  font-family: 'Jua', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+}
+
+.runline-selected {
+  filter: drop-shadow(0 0 6px rgba(34, 197, 94, 0.9));
+}
+
+.btn-tap {
+  transition: transform 0.12s ease;
+}
+.btn-tap:active {
+  transform: scale(0.96);
+}
+
+@keyframes pulseGlow {
+  0%   { box-shadow: 0 0 0 0 rgba(34,197,94,.45); }
+  70%  { box-shadow: 0 0 0 10px rgba(34,197,94,0); }
+  100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+}
+.active-glow {
+  animation: pulseGlow 1.2s ease-out infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin { animation: spin 1s linear infinite; }
+
+.disabled {
+  opacity: .6;
+  pointer-events: none;
+}
